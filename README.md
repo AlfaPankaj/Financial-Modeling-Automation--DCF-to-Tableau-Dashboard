@@ -1,0 +1,2 @@
+# Financial Modeling Automation: DCF to Tableau Dashboard
+This project provides a powerful solution for financial analysts and business intelligence professionals by automating the transformation of a complex, multi-sheet Discounted Cash Flow (DCF) model from Excel into a clean, Tableau-ready dataset. The end goal is to enable dynamic, interactive visualization of financial projections and valuation metrics.
